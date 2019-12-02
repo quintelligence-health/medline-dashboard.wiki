@@ -8,6 +8,13 @@ This dashboard is composed by:
 - a set of visualisation modules that can be used to construct the dashboards in (I) and each of which represents a question to be monitored, with the tool to create new modules in predefined formats
 - a dashboard with the visualisation of the main aspects of the raw data, and a query box that can be used to directly query over the dataset
 
+To deploy and run this service the user needs to install elasticSearch and Kibana on the assigned server and download the MEDLINE dataset using an FTP connection. Then the data must be clean, preprocessed and loaded to elasticSearch with the scripts available in this repository, in order to build the index that is referenced by Kibana. 
+
+- [Installing elasticSearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html)
+- [Installing Kibana](https://www.elastic.co/guide/en/kibana/current/install.html)
+- [Downloading the MEDLINE/PubMed dataset](https://www.nlm.nih.gov/databases/download/pubmed_medline.html)
+- [Cleaning, preprocessing and loading the data]()
+
 To utilize this dedicated dashboard, the appropriate workflow is as follows:
 1. The user will be presented with the monitoring dashboard with options on the left side bar
 2. The user can start by exploring the available visualisation with mouse over
