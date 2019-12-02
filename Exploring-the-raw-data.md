@@ -16,4 +16,4 @@ After the user being satisfied with the search results, (s)he can save the searc
 
 ![Screenshot 3](https://github.com/joaopitacosta/images/blob/master/Picture3.png)
 
-Back to the main page
+Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
