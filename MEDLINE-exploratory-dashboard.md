@@ -21,4 +21,4 @@ In the following we represent the workflow on the creation of the monitoring das
 
 - [Exploring the raw data](https://github.com/quintelligence-health/medline-dashboard/wiki/Exploring-the-raw-data)
 - [Creating-a-visualisation-module](https://github.com/quintelligence-health/medline-dashboard/wiki/Creating-a-visualisation-module)
-- 
+- [Building and sharing a monitoring dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/Building-and-sharing-a-monitoring-dashboard)
