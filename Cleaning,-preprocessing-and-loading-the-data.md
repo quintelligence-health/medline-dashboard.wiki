@@ -1,0 +1,1 @@
+In this section we describe the scripts that we make available to clean, preprocess and load the MEDLINE dataset to elasticSearch.
