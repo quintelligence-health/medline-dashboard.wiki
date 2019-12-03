@@ -5,6 +5,8 @@ In this exploratory MEDLINE dedicated dashboard, the user can visualise the aspe
 (ii) the visual modules creator permitting the less technical user to easily create new interactive visualisation modules; 
 (iii) the live dashboard, that can be set up through iframe as a live window of the decision-maker’s workflow, enabling to monitor the status of the KPIs represented at each visualisation module. 
 
+![Screenshot medline dashboard](https://github.com/joaopitacosta/images/blob/master/medlined0.png)
+
 This dashboard is composed by:
 - a series of dashboards that can be used by decision-makers as monitoring dashboards each of which representing one study/topic (e.g., childhood obesity)
 - a set of visualisation modules that can be used to construct the dashboards in (I) and each of which represents a question to be monitored, with the tool to create new modules in predefined formats
