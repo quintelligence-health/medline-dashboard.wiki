@@ -7,3 +7,5 @@ The Kibana dashboard permits the user to profit of data visualization modules th
 MIDAS ElasticSearch Demo
 
 [![MEDLINE dashboard video](https://img.youtube.com/vi/wwKBPjxQwOY/0.jpg)](https://www.youtube.com/watch?v=wwKBPjxQwOY)
+
+Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
