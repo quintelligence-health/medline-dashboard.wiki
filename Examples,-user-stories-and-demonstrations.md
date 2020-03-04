@@ -4,8 +4,8 @@ The Kibana dashboard permits the user to profit of data visualization modules th
 - the visualization modules based on Kibana do not require technical skills and enable the data exploration by a diversity of professionals
 - the system includes a powerful querying engine based on the open-source information retrieval software library Lucene 
 
-MIDAS ElasticSearch Demo
+####MIDAS MeSH Classifier Demo
 
-[![MEDLINE dashboard video](https://img.youtube.com/vi/wwKBPjxQwOY/0.jpg)](https://www.youtube.com/watch?v=wwKBPjxQwOY)
+[![MIDAS MeSH Classifier Demo](http://img.youtube.com/vi/8cbNI46zbXs/0.jpg)](http://www.youtube.com/watch?v=8cbNI46zbXs)
 
 Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
