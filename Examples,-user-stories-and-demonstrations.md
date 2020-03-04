@@ -6,6 +6,6 @@ The Kibana dashboard permits the user to profit of data visualization modules th
 
 ####MIDAS MeSH Classifier Demo
 
-[![MIDAS MeSH Classifier Demo](http://img.youtube.com/vi/8cbNI46zbXs/0.jpg)](http://www.youtube.com/watch?v=8cbNI46zbXs)
+[![MIDAS MeSH Classifier Demo](http://img.youtube.com/vi/SaAvWi4Q_UI/0.jpg)](http://www.youtube.com/watch?v=SaAvWi4Q_UI)
 
 Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
