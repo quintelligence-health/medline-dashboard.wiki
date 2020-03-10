@@ -11,6 +11,7 @@ Then the monitoring dashboard can be shared by choosing the option “share” i
 ![Screenshot 10](https://github.com/joaopitacosta/images/blob/master/medlined10.png)
 
 When the native security is configured, requesting username/password, the access to the dashboard can embed the credentials in the shared URL. This needs to be done only once as the browser will then remember the login credentials. This is as follows: 
+
 **shared short link**?embed=true&height=600&width=800&kibana_auth=**password**
 
 Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
